@@ -1,0 +1,5 @@
+# AI assistance: deployment hardening suggestion; confirm Apache AllowOverride is enabled.
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar)$">
+  Require all denied
+</FilesMatch>

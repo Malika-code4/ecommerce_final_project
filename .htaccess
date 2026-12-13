@@ -1,0 +1,5 @@
+
+# Protect local database credentials
+<Files "db_cred.local.php">
+    Require all denied
+</Files>

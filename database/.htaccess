@@ -1,0 +1,2 @@
+# AI assistance: prevent public download of database dumps and migrations.
+Require all denied

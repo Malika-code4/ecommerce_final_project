@@ -1,0 +1,2 @@
+# AI assistance: prevent direct web access to configuration and bootstrap files.
+Require all denied

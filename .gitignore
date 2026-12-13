@@ -1,0 +1,7 @@
+# AI assistance: added standard exclusions to help protect local secrets and generated files.
+/core/db_cred.local.php
+/core/db_cred.php
+/error/*.log
+!/error/.gitkeep
+.DS_Store
+Thumbs.db
