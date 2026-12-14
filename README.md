@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # CampusKart — reorganised MVC-style project
 
 This package follows the requested root folder skeleton and keeps the original public route names working through small root compatibility files. The main marketplace and account pages have been relocated under `views/`; `core/` owns bootstrap, configuration, database connection, mail, sessions, and payment helpers. Reusable data-access classes and controllers are in `classes/` and `controllers/`.
@@ -57,3 +58,6 @@ The original CampusKart feature pages are preserved under `views/` to avoid chan
 ## AI assistance disclosure
 
 The project includes file-level comments identifying AI-assisted relocation, scaffolding, configuration and refactoring support. The requested **35% AI-use figure is recorded as an approximate project-level declaration**, not a forensic measurement of source-code authorship. The estimate should only be submitted if it accurately reflects the student's own contribution and the institution's disclosure rules. Review and understand every changed file before submission.
+=======
+# ecommerce_final_project
+>>>>>>> b9b0147d9cdacddddb9d2adc57a56af4c71dfc10
